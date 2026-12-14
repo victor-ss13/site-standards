@@ -4,7 +4,7 @@
   "private": true,
   "description": "Standards, shared files and reference snippets for local business sites. Not a site.",
   "scripts": {
-    "check": "tsc --noEmit && eslint --config eslint.config.mjs && prettier --check .",
+    "check": "tsc --noEmit && eslint --config eslint.config.mjs && prettier --check . && node scripts/check-scss.mjs",
     "format": "prettier --write ."
   },
   "devDependencies": {

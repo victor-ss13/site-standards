@@ -28,7 +28,7 @@ Examples use the fictional business: **Oakline Home Services**, **(202) 555-0147
 
 ## Verify
 
-`npm run check`. SCSS and Next.js behavior need a throwaway build.
+`npm run check`, which also compiles the SCSS of the snippets. Next.js behavior needs a throwaway build.
 
 ## Git
 

@@ -35,7 +35,7 @@ npm ci
 npm run check
 ```
 
-`check` type-checks, lints and format-checks the snippets and scripts. It does not build a site and does not compile the SCSS: after changing a snippet or a file, try it in a throwaway Next.js project.
+`check` type-checks, lints and format-checks the snippets and scripts, and compiles every `.scss` in `snippets/`. It does not build a site: after changing a snippet or a file, try it in a throwaway Next.js project.
 
 ## Propose a change to a standard
 
