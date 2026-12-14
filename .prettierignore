@@ -1,0 +1,5 @@
+*.md
+.claude/
+.impeccable/
+Claude outputs/
+package-lock.json
