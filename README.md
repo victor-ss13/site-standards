@@ -46,3 +46,7 @@ npm run check
 5. Keep every example on the fictional business, Oakline Home Services. No client data, ever.
 
 Sites already published are not changed automatically: they adopt the change when they are next worked on.
+
+## License
+
+[MIT](LICENSE).

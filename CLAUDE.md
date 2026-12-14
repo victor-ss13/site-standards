@@ -11,6 +11,8 @@ No file and no commit message may contain:
 - paths to folders on anyone's computer;
 - notes about owners, approvals or open client questions.
 
+The one exception is the copyright line in `LICENSE`.
+
 Examples use the fictional business: **Oakline Home Services**, **(202) 555-0147**, **oakline.example**. In `templates/`, fields are `<Placeholders>`.
 
 ## Writing standards
