@@ -1,0 +1,25 @@
+# Applying the standards to a new site
+
+The order matters: tooling first, so every later step is checked.
+
+What is **per site** and not covered here: palette, fonts, which sections exist and in what order, layout and visual direction.
+
+## Order
+
+1. **Repository.** `git init -b main` in the new folder.
+2. **Shared files.** Copy everything inside `files/`, hidden folders included, to the root of the site. Change nothing.
+3. **Hook.** `git config core.hooksPath .githooks`, then `git add .githooks/commit-msg` and `git update-index --chmod=+x .githooks/commit-msg`, so the hook also runs on Linux and macOS.
+4. **Package.** Write `package.json` with the scripts and pinned versions in [stack.md](stack.md), then `npm install` and commit the lockfile.
+5. **Documents.** Copy `templates/CLAUDE.md`, `DESIGN.md`, `CREDITS.md` and `README.md` to the root and fill in every `<placeholder>`.
+6. **Skeleton.** Following [architecture.md](architecture.md), copy the snippets the site needs into `src/`, at the path named on the first line of each one. Rename `site.example.ts` to `site.ts` and `en.example.ts` to `en.ts`. Write the pages: the snippets define no page and no section.
+7. **Preview mode.** Keep `preview: true` in `src/config/site.ts` until the owner approves ([seo.md](seo.md)).
+8. **Design.** Fill in `DESIGN.md`, then set the values in `src/styles/_tokens.scss` ([tokens.md](tokens.md)).
+9. **Languages.** One language is the start; add the second as described in [i18n.md](i18n.md).
+10. **Photos.** Create `scripts/photos.config.mjs` and run `npm run images` ([images.md](images.md)).
+11. **Modules**, only if the site needs them: [WhatsApp form](modules/whatsapp-form.md), [navigation menu](modules/nav-menu.md), [steps](modules/steps.md).
+12. **Review** against [review-checklist.md](review-checklist.md).
+13. **Before publishing**, go through [pre-publish-checklist.md](pre-publish-checklist.md).
+
+## Check
+
+`npm run lint`, `npm run format:check`, `npm run build` and `npx tsc --noEmit` all pass, and `git grep -n -E "<[A-Z][^<>]*>" -- "*.md"` returns no unfilled placeholder.
