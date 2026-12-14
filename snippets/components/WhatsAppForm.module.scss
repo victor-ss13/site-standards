@@ -1,0 +1,43 @@
+// Illustrates docs/modules/whatsapp-form.md
+@use "../styles/mixins" as *;
+
+.form {
+  display: grid;
+  gap: var(--space-16);
+}
+
+.field {
+  display: grid;
+  gap: var(--space-4);
+
+  input,
+  select,
+  textarea {
+    width: 100%;
+    min-width: 0;
+    min-height: var(--space-48);
+    padding: var(--space-12);
+    border: var(--hairline) solid var(--color-line-strong); // a control border needs 3:1
+    font: inherit;
+  }
+}
+
+.submit {
+  @include tap-target;
+  justify-self: start;
+  padding-inline: var(--space-24);
+  border: 0;
+  background: var(--color-accent);
+  color: var(--color-bg);
+  font: inherit;
+  cursor: pointer;
+
+  &:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+  }
+}
+
+.status:empty {
+  position: absolute; // takes no grid gap while empty, and stays in the accessibility tree
+}

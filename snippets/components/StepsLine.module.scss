@@ -1,0 +1,41 @@
+// Illustrates docs/modules/steps.md and docs/motion.md
+
+.wrapper {
+  position: relative;
+  padding-left: var(--space-24);
+}
+
+// The static version: the whole line, drawn
+.line {
+  position: absolute;
+  inset-block: 0;
+  left: 0;
+  width: 2px;
+  background: var(--color-accent);
+  transform-origin: top;
+}
+
+// Only with support and without a reduced-motion preference does it draw on scroll
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .wrapper {
+      view-timeline-name: --steps;
+    }
+
+    .line {
+      animation-name: draw;
+      animation-timing-function: linear;
+      animation-fill-mode: both;
+      animation-timeline: --steps;
+      // Starts when the top of the steps is at 75% of the screen, ends when their
+      // bottom is at 50%
+      animation-range: cover 25vh cover calc(100% - 50vh);
+    }
+  }
+}
+
+@keyframes draw {
+  from {
+    transform: scaleY(0);
+  }
+}

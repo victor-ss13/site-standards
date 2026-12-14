@@ -1,0 +1,39 @@
+// Illustrates docs/i18n.md and docs/accessibility.md
+@use "../styles/mixins" as *;
+
+.root {
+  position: relative;
+}
+
+.current {
+  @include tap-target;
+  border: var(--hairline) solid var(--color-line-strong);
+  list-style: none;
+  cursor: pointer;
+
+  &::-webkit-details-marker {
+    display: none;
+  }
+}
+
+.list {
+  position: absolute;
+  inset: 100% 0 auto auto;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border: var(--hairline) solid var(--color-line-strong);
+  background: var(--color-surface);
+}
+
+.option {
+  @include tap-target;
+  justify-content: flex-start;
+  padding-inline: var(--space-16);
+  color: var(--color-text);
+  white-space: nowrap;
+
+  &[aria-current="page"] {
+    font-weight: 700;
+  }
+}

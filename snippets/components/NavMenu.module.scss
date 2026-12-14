@@ -1,0 +1,69 @@
+// Illustrates docs/modules/nav-menu.md
+@use "../styles/mixins" as *;
+
+.toggle {
+  @include tap-target;
+  padding-inline: var(--space-12);
+  border: var(--hairline) solid var(--color-line-strong);
+  background: transparent;
+  color: var(--color-text);
+  font: inherit;
+  cursor: pointer;
+
+  @include from(md) {
+    display: none;
+  }
+}
+
+// Phone: a panel below the header
+.nav {
+  position: absolute;
+  inset: 100% 0 auto;
+  padding: var(--space-8) var(--gutter);
+  border-bottom: var(--hairline) solid var(--color-line);
+  background: var(--color-bg);
+  // Closed: out of sight, of the tab order and of the screen reader
+  visibility: hidden;
+
+  &[data-open="true"] {
+    visibility: visible;
+  }
+
+  @include from(md) {
+    position: static;
+    padding: 0;
+    border: 0;
+    visibility: visible;
+  }
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  @include from(md) {
+    flex-direction: row;
+    column-gap: var(--space-16);
+  }
+}
+
+.link {
+  @include tap-target;
+  justify-content: flex-start;
+  color: var(--color-text);
+}
+
+// Without JavaScript the button does nothing: show the links instead
+@media (scripting: none) {
+  .toggle {
+    display: none;
+  }
+
+  .nav {
+    position: static;
+    visibility: visible;
+  }
+}

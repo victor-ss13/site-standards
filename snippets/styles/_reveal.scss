@@ -1,0 +1,19 @@
+// Illustrates docs/motion.md. CSS of components/RevealOnScroll.tsx
+// Without the attribute (no JavaScript, or already on screen) nothing changes.
+@use "mixins" as *;
+
+@media screen {
+  @include motion-ok {
+    [data-reveal-state="hidden"] {
+      opacity: 0;
+      transform: translateY(var(--space-12));
+    }
+
+    // The transition lives here only: hiding is instant, revealing is smooth
+    [data-reveal-state="visible"] {
+      transition:
+        opacity var(--duration-slow) var(--ease-emphasis),
+        transform var(--duration-slow) var(--ease-emphasis);
+    }
+  }
+}

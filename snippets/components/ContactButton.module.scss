@@ -1,0 +1,20 @@
+// Illustrates docs/accessibility.md
+@use "../styles/mixins" as *;
+
+.button {
+  @include tap-target;
+  flex-wrap: wrap;
+  padding-inline: var(--space-24);
+  border-radius: var(--radius-md);
+  background: var(--color-accent);
+  color: var(--color-bg);
+  text-decoration: none;
+
+  &:hover {
+    background: var(--color-accent-hover);
+  }
+}
+
+.number {
+  white-space: nowrap;
+}
