@@ -6,7 +6,7 @@ One verifiable item per standard. The review marks each **pass**, **fail** (with
 
 - [ ] S1 App Router, strict TypeScript, SCSS Modules, no CSS framework.
 - [ ] S2 `output: "export"`; every route is static in the build table.
-- [ ] S3 Node 22 locally and in CI.
+- [ ] S3 Node 26 locally and in CI.
 - [ ] S4 Versions match the table; lockfile committed.
 - [ ] S5 `AGENTS.md` committed.
 - [ ] A1 No phone, link or hours written inside `components/` or `app/`.
@@ -98,7 +98,7 @@ One verifiable item per standard. The review marks each **pass**, **fail** (with
 ## Hosting ([hosting.md](hosting.md))
 
 - [ ] O1 `wrangler.jsonc` at the root, from the template; `name` is the Worker's name and there is no `<placeholder>`.
-- [ ] O2 `.node-version` is `22`; the host builds with Node 22.
+- [ ] O2 `.node-version` is `26`; the host builds with Node 26.
 - [ ] O3 The hosting account is the client's, and the developer is an invited member.
 - [ ] O4 A wrong URL answers `404` with the site's `404.html`, and `/<lang>` answers `200`.
 

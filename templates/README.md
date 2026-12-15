@@ -8,7 +8,7 @@ Next.js (App Router), TypeScript and SCSS Modules, exported as static files. No 
 
 ## Run
 
-Requires Node.js 22.
+Requires Node.js 26.
 
 ```sh
 npm ci
@@ -51,7 +51,7 @@ npx tsc --noEmit
 
 ## Publish
 
-<Host, which branch publishes, and who may publish>. Hosting is set up as in the standards' `docs/hosting.md`: Cloudflare Workers Static Assets, `wrangler.jsonc` at the root, Node 22.
+<Host, which branch publishes, and who may publish>. Hosting is set up as in the standards' `docs/hosting.md`: Cloudflare Workers Static Assets, `wrangler.jsonc` at the root, Node 26.
 
 ## Set up another computer
 

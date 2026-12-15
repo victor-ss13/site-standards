@@ -26,11 +26,11 @@ Plan rules change: read the host's current terms before publishing.
 - **Why:** the version is pinned in the command, so a Wrangler release cannot change a build, and the site's lockfile stays free of the host's tool.
 - **Check:** `git grep -n wrangler -- package.json` returns nothing; the dashboard shows the two commands above.
 
-## Node 22 on the host
+## Node 26 on the host
 
-- **Rule:** `.node-version` with `22`, from `files/`.
-- **Why:** the host's default is Node 24, and the site is built and checked on 22 ([stack.md](stack.md)).
-- **Check:** the build log of the host starts with Node 22.
+- **Rule:** `.node-version` with `26`, from `files/`.
+- **Why:** the host's default is Node 24, and the site is built and checked on 26 ([stack.md](stack.md)).
+- **Check:** the build log of the host starts with Node 26.
 
 ## Domain
 

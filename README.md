@@ -27,7 +27,7 @@ Follow [docs/new-site.md](docs/new-site.md). Review with [docs/review-checklist.
 
 ## Verify this repository
 
-Requires Node.js 22.
+Requires Node.js 26.
 
 ```sh
 git config core.hooksPath .githooks
