@@ -12,11 +12,11 @@
 - **Why:** these sites have no data that changes per request. Plain files are cheap to host and have nothing to attack or keep running.
 - **Check:** `npm run build` writes `out/`, and every route in the printed table is static (`○`) or prerendered (`●`).
 
-## Node 22
+## Node 26
 
-- **Rule:** Node 22 locally and in CI.
-- **Why:** the same runtime in both places.
-- **Check:** `node -v`; `node-version: 22` in `.github/workflows/ci.yml`.
+- **Rule:** Node 26 locally, in CI and on the host. `.node-version` says `26`.
+- **Why:** the same runtime in every place; the host's default is different ([hosting.md](hosting.md)). Node 22 loses support in April 2027, and Node 26 is LTS until April 2029.
+- **Check:** `node -v`; `node-version: 26` in `.github/workflows/ci.yml`; `.node-version` contains `26`.
 
 ## Pinned versions
 

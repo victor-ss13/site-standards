@@ -24,6 +24,9 @@ next-env.d.ts
 # vercel
 .vercel/
 
+# cloudflare
+.wrangler/
+
 # design: mockup copies and heavy, regenerable PNGs
 design/assets/
 design/*.png

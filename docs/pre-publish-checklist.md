@@ -28,6 +28,7 @@ Run on the built site, ideally on the host's preview URL. Every box is checked o
 - [ ] Hosting account and domain are in the client's name, or the arrangement is agreed in writing.
 - [ ] The hosting plan's terms allow commercial use. Some free tiers do not.
 - [ ] `site.url` is the production address.
+- [ ] The host is set up as in [hosting.md](hosting.md), and its curl check passes.
 
 ## Going public
 

@@ -8,6 +8,7 @@ Copy them unchanged. A change that every site should have is made here first.
 | ---------------------------------- | --------------------------------------------------------------------------------------------------- |
 | `.github/workflows/ci.yml`         | On push and pull request: install, lint, format check, build, type check                            |
 | `.githooks/commit-msg`             | Removes attribution trailers from commit messages ([git.md](git.md))                                |
+| `.node-version`                    | Node 26 for hosts that read it ([hosting.md](hosting.md))                                           |
 | `.gitignore`                       | Keeps out dependencies, build output, env files, original photos and local tool caches              |
 | `.gitattributes`                   | LF line endings; binary files untouched                                                             |
 | `.prettierrc`                      | 100 columns, Prettier defaults otherwise                                                            |

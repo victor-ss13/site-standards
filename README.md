@@ -22,12 +22,12 @@ Follow [docs/new-site.md](docs/new-site.md). Review with [docs/review-checklist.
 - [Stack](docs/stack.md) and [architecture](docs/architecture.md)
 - [Languages](docs/i18n.md), [tokens](docs/tokens.md), [accessibility](docs/accessibility.md), [SEO](docs/seo.md)
 - [Images](docs/images.md), [motion](docs/motion.md), [honesty](docs/honesty.md)
-- [Git](docs/git.md), [tooling](docs/tooling.md), [pitfalls](docs/pitfalls.md)
+- [Hosting](docs/hosting.md), [git](docs/git.md), [tooling](docs/tooling.md), [pitfalls](docs/pitfalls.md)
 - Modules: [WhatsApp form](docs/modules/whatsapp-form.md), [navigation menu](docs/modules/nav-menu.md), [steps](docs/modules/steps.md)
 
 ## Verify this repository
 
-Requires Node.js 22.
+Requires Node.js 26.
 
 ```sh
 git config core.hooksPath .githooks
