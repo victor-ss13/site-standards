@@ -51,4 +51,4 @@ curl -sI https://<address>/images/share.jpg
 
 Expected: `200` with `text/html` for the first two, `404` for the third (its body is the site's `404.html`), and `200` with `image/jpeg` for the last. Also, `/<lang>/` and `/<lang>.html` answer `307` to `/<lang>`.
 
-These results were obtained with `wrangler@4.173.1 dev` and a Next.js 16.5.1 export in three languages. The published Worker was not tested here.
+These results were obtained with `wrangler@4.173.1 dev` and a Next.js 16.5.1 export in three languages. A published site in three languages then confirmed the same statuses for `/`, `/<lang>`, a missing address and the share image, and its preview build and production build both passed with `.node-version` at `26`.
