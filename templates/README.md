@@ -51,7 +51,7 @@ npx tsc --noEmit
 
 ## Publish
 
-<Host, which branch publishes, and who may publish>
+<Host, which branch publishes, and who may publish>. Hosting is set up as in the standards' `docs/hosting.md`: Cloudflare Workers Static Assets, `wrangler.jsonc` at the root, Node 22.
 
 ## Set up another computer
 

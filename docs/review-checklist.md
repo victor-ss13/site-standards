@@ -95,6 +95,13 @@ One verifiable item per standard. The review marks each **pass**, **fail** (with
 - [ ] G7 The files from `files/` are unchanged.
 - [ ] G8 Lint, format check, build and `tsc` pass, locally and in CI.
 
+## Hosting ([hosting.md](hosting.md))
+
+- [ ] O1 `wrangler.jsonc` at the root, from the template; `name` is the Worker's name and there is no `<placeholder>`.
+- [ ] O2 `.node-version` is `22`; the host builds with Node 22.
+- [ ] O3 The hosting account is the client's, and the developer is an invited member.
+- [ ] O4 A wrong URL answers `404` with the site's `404.html`, and `/<lang>` answers `200`.
+
 ## Modules, if used
 
 - [ ] W1 [WhatsApp form](modules/whatsapp-form.md): blocked tab handled, status announced, number from config.
