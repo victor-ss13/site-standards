@@ -22,9 +22,9 @@ Plan rules change: read the host's current terms before publishing.
 
 ## Build settings
 
-- **Rule:** in the Worker's Git build settings: build command `npm run build`, deploy command `npx wrangler@4.173.1 deploy`, production branch `main`. Wrangler is not a dependency of the site.
-- **Why:** the version is pinned in the command, so a Wrangler release cannot change a build, and the site's lockfile stays free of the host's tool.
-- **Check:** `git grep -n wrangler -- package.json` returns nothing; the dashboard shows the two commands above.
+- **Rule:** in the Worker's Git build settings: build command `npm run build`, deploy command `npx wrangler@4.173.1 deploy`, production branch `main`. Wrangler is not a dependency of the site. The preview command is `npx wrangler@4.173.1 preview`, and it runs on the other branches.
+- **Why:** the version is pinned in the command, so a Wrangler release cannot change a build, and the site's lockfile stays free of the host's tool. The preview command requires a `previews` block in `wrangler.jsonc`, even an empty one (`"previews": {}`). The production deploy works without it, so the omission only shows on the first pull request.
+- **Check:** `git grep -n wrangler -- package.json` returns nothing; the dashboard shows the three commands above; `wrangler.jsonc` has `"previews"`.
 
 ## Node 26 on the host
 
