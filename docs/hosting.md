@@ -34,8 +34,8 @@ Plan rules change: read the host's current terms before publishing.
 
 ## Domain
 
-- **Rule:** publish first at the `workers.dev` address, for approval. Move to the client's domain afterwards, and update `site.url` in `src/config/site.ts` at the same time.
-- **Why:** canonical links, `og:url`, the sitemap and the share image use `site.url` ([seo.md](seo.md)); they must name the address the visitors use.
+- **Rule:** publish first at the `workers.dev` address, for approval. Move to the client's domain afterwards, and update `site.url` in `src/config/site.ts` at the same time. The approval address may stay in the developer's account, but the final domain goes only in the client's account.
+- **Why:** the domain is the client's asset and must not depend on the developer's account. Canonical links, `og:url`, the sitemap and the share image use `site.url` ([seo.md](seo.md)); they must name the address the visitors use.
 - **Check:** `og:url` and `og:image` in the published HTML are on the address being served.
 
 ## Check
@@ -46,7 +46,7 @@ On the published address, with `<lang>` a non-root language:
 curl -sI https://<address>/
 curl -sI https://<address>/<lang>
 curl -sI https://<address>/this-page-does-not-exist
-curl -sI https://<address>/share.jpg
+curl -sI https://<address>/images/share.jpg
 ```
 
 Expected: `200` with `text/html` for the first two, `404` for the third (its body is the site's `404.html`), and `200` with `image/jpeg` for the last. Also, `/<lang>/` and `/<lang>.html` answer `307` to `/<lang>`.
