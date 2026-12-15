@@ -14,9 +14,9 @@
 
 ## Node 22
 
-- **Rule:** Node 22 locally and in CI.
-- **Why:** the same runtime in both places.
-- **Check:** `node -v`; `node-version: 22` in `.github/workflows/ci.yml`.
+- **Rule:** Node 22 locally, in CI and on the host. `.node-version` says `22`.
+- **Why:** the same runtime in every place; the host's default is newer ([hosting.md](hosting.md)).
+- **Check:** `node -v`; `node-version: 22` in `.github/workflows/ci.yml`; `.node-version` contains `22`.
 
 ## Pinned versions
 
