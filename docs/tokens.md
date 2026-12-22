@@ -25,6 +25,12 @@ The **names** are the standard. The **values** are per site.
 
 Focus, motion and spacing have their own tokens: `--focus-width`, `--focus-offset`, `--duration-press`, `--duration-fast`, `--duration-base`, `--duration-slow`, `--stagger`, `--ease-out`, `--ease-emphasis`, `--space-*`, `--gutter`, `--section-pad`, `--header-h`, `--container-max`.
 
+## Two curves, two uses
+
+- **Rule:** `--ease-emphasis` for everything that moves: entrances, the pressed state, menus. `--ease-out` only for a change of color or opacity with no movement. Never `ease-in` in an interface.
+- **Why:** `ease-in` starts slowly exactly when the person is looking, so the interface feels late. `--ease-emphasis` starts fast and settles, which reads as a response.
+- **Check:** `git grep -n "ease-in" -- "src/**/*.scss"` returns nothing; every `transition` that includes `transform` uses `var(--ease-emphasis)`.
+
 ## Type is in rem, with a viewport cap on large sizes
 
 - **Rule:** font sizes are in `rem`. Headings and other large text are capped by `vw`, for example `min(2.5rem, 13vw)` or `clamp(min(3rem, 16vw), 6vw, 4.5rem)`. Body text has no cap.
