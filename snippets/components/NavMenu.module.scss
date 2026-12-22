@@ -9,6 +9,7 @@
   color: var(--color-text);
   font: inherit;
   cursor: pointer;
+  @include pressable(var(--color-surface));
 
   @include from(md) {
     display: none;

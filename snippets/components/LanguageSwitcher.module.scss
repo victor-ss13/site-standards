@@ -10,6 +10,7 @@
   border: var(--hairline) solid var(--color-line-strong);
   list-style: none;
   cursor: pointer;
+  @include pressable(var(--color-surface));
 
   &::-webkit-details-marker {
     display: none;

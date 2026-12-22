@@ -17,7 +17,7 @@ Run on the built site, ideally on the host's preview URL. Every box is checked o
 
 ## Behavior
 
-- [ ] Tested on a real phone and on a desktop: links, buttons, form and keyboard navigation.
+- [ ] Tested on a real phone and on a desktop: links, buttons, form and keyboard navigation. On the phone, tap each button, see it respond, and check that its color does not stay stuck.
 - [ ] 320 px with the font at 200%, JavaScript off and reduced motion ([accessibility.md](accessibility.md)).
 - [ ] axe with no violation; Lighthouse accessibility 100.
 - [ ] The link preview shows the right image and text in a chat app.

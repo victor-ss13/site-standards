@@ -23,7 +23,7 @@ The **names** are the standard. The **values** are per site.
 - **Why:** `--color-brick` stops being true after a palette change; a role stays true, and shared code works on every site.
 - **Check:** `git grep -n -E "#[0-9a-fA-F]{3,8}\b|rgba?\(" -- "src/**/*.scss" ":!src/styles/_tokens.scss"` returns nothing.
 
-Focus, motion and spacing have their own tokens: `--focus-width`, `--focus-offset`, `--duration-fast`, `--duration-base`, `--duration-slow`, `--stagger`, `--ease-out`, `--ease-emphasis`, `--space-*`, `--gutter`, `--section-pad`, `--header-h`, `--container-max`.
+Focus, motion and spacing have their own tokens: `--focus-width`, `--focus-offset`, `--duration-press`, `--duration-fast`, `--duration-base`, `--duration-slow`, `--stagger`, `--ease-out`, `--ease-emphasis`, `--space-*`, `--gutter`, `--section-pad`, `--header-h`, `--container-max`.
 
 ## Type is in rem, with a viewport cap on large sizes
 

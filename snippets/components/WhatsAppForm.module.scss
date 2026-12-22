@@ -31,6 +31,7 @@
   color: var(--color-bg);
   font: inherit;
   cursor: pointer;
+  @include pressable(var(--color-accent-hover));
 
   &:disabled {
     cursor: not-allowed;

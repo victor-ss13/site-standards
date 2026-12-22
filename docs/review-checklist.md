@@ -44,6 +44,8 @@ One verifiable item per standard. The review marks each **pass**, **fail** (with
 - [ ] X7 Everything readable without JavaScript.
 - [ ] X8 Nothing moves with reduced motion.
 - [ ] X9 No horizontal scroll at 320 px and 200% font.
+- [ ] X10 Hover styles are inside hover-ok; nothing depends on hover alone.
+- [ ] X11 Buttons and controls show a pressed state, without movement under reduced motion.
 
 ## SEO ([seo.md](seo.md))
 

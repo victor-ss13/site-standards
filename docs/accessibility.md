@@ -22,6 +22,12 @@ Snippets: `snippets/styles/globals.scss`, `snippets/components/RootDocument.tsx`
 - **Why:** small targets are missed on a phone, often by someone standing on a job.
 - **Check:** inspect the box of each control at 390 px wide.
 
+## Hover and press
+
+- **Rule:** `:hover` styles go inside `@include hover-ok`. Buttons and controls have a pressed state with `@include pressable(<color>)`. No information or action depends on hover alone. Do not use `pressable` on an element that has `data-reveal`: both rules set `transition`, and one cancels the other.
+- **Why:** after a tap, a phone keeps `:hover` on, so the color sticks; and without a pressed state, a person who taps cannot tell the tap landed.
+- **Check:** `git grep -n ":hover" -- "src/**/*.scss"` shows only rules inside `hover-ok`. In DevTools phone mode, the button color returns to normal after a tap. With `reduce` emulated, a pressed button changes color and not size.
+
 ## The accessible name contains the visible label
 
 - **Rule:** if a control shows "Call", its accessible name includes "Call". Add context after or before it, never replace it.

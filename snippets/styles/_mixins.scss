@@ -24,6 +24,28 @@ $breakpoints: (
   }
 }
 
+// Only for a pointer that really hovers: after a tap, a phone keeps :hover on
+@mixin hover-ok {
+  @media (hover: hover) and (pointer: fine) {
+    @content;
+  }
+}
+
+// Pressed state for every pointer. The color stays with reduced motion; the scale does not
+@mixin pressable($pressed-bg) {
+  &:active:not(:disabled) {
+    background: $pressed-bg;
+  }
+
+  @include motion-ok {
+    transition: transform var(--duration-press) var(--ease-emphasis);
+
+    &:active:not(:disabled) {
+      transform: scale(0.97);
+    }
+  }
+}
+
 @mixin tap-target {
   display: inline-flex;
   align-items: center;
@@ -31,4 +53,5 @@ $breakpoints: (
   gap: var(--space-8);
   min-width: var(--space-48);
   min-height: var(--space-48);
+  touch-action: manipulation; // no double-tap zoom here; pinch zoom still works
 }
